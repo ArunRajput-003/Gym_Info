@@ -4,13 +4,13 @@
 :root {
   font-family: 'DM Sans', sans-serif;
   color: #ffffff;
-  background: #080808;
+  background: #13110d;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   --gold: #d6a64f;
-  --black: #080808;
-  --surface: #151515;
+  --black: #13110d;
+  --surface: #1c1913;
   --muted: #a1a1a1;
 }
 

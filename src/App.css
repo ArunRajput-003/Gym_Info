@@ -5,7 +5,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: rgba(8, 8, 8, 0.94);
+  background: rgba(19, 17, 13, 0.95);
   border-bottom: 1px solid rgba(255,255,255,0.08);
   position: fixed;
   top: 0;
@@ -112,7 +112,7 @@
     width: 100%;
     padding: 25px;
     gap: 22px;
-    background: #111;
+    background: #18150f;
     border-bottom: 1px solid #333;
   }
 
@@ -455,7 +455,9 @@
 }
 
 .about {
-  background: #0d0d0d;
+  background:
+    radial-gradient(ellipse at 80% 40%, rgba(214,166,79,0.07), transparent 48%),
+    #15120d;
   position: relative;
   overflow: hidden;
 }
@@ -762,7 +764,7 @@
   align-items: center;
   overflow: hidden;
   padding: 120px 7% 90px;
-  background: #080808;
+  background: #13110d;
   isolation: isolate;
 }
 
@@ -788,14 +790,14 @@
   background:
     linear-gradient(
       90deg,
-      #080808 0%,
-      rgba(8,8,8,0.94) 25%,
-      rgba(8,8,8,0.65) 52%,
-      rgba(8,8,8,0.12) 100%
+      #13110d 0%,
+      rgba(19,17,13,0.86) 25%,
+      rgba(19,17,13,0.5) 52%,
+      rgba(19,17,13,0.06) 100%
     ),
     linear-gradient(
       0deg,
-      #080808 0%,
+      #13110d 0%,
       transparent 35%,
       rgba(0,0,0,0.2) 100%
     );
@@ -1031,11 +1033,11 @@
     background:
       linear-gradient(
         180deg,
-        rgba(8,8,8,0.48) 0%,
-        rgba(8,8,8,0.2) 55%,
-        #080808 100%
+        rgba(19,17,13,0.48) 0%,
+        rgba(19,17,13,0.2) 55%,
+        #13110d 100%
       ),
-      linear-gradient(90deg, rgba(8,8,8,0.3), transparent);
+      linear-gradient(90deg, rgba(19,17,13,0.3), transparent);
   }
 
   .athlete-caption {
@@ -1082,7 +1084,10 @@
 ================================= */
 
 .features-section {
-  background: #080808;
+  background:
+    radial-gradient(ellipse at 85% 12%, rgba(214,166,79,0.12), transparent 48%),
+    radial-gradient(ellipse at 5% 78%, rgba(214,166,79,0.06), transparent 42%),
+    #15120d;
   padding: 120px 7%;
   position: relative;
   overflow: hidden;
@@ -1135,10 +1140,10 @@
   overflow: hidden;
   background: linear-gradient(
     145deg,
-    #181818,
-    #101010
+    #211e18,
+    #17140f
   );
-  border: 1px solid #292929;
+  border: 1px solid rgba(214,166,79,0.14);
   padding: 30px;
   transition:
     border-color 0.35s,
@@ -1150,8 +1155,8 @@
   border-color: rgba(214,166,79,0.65);
   background: linear-gradient(
     145deg,
-    #202020,
-    #111111
+    #29241b,
+    #1b1710
   );
   box-shadow: 0 15px 45px rgba(0,0,0,0.3);
 }
@@ -1471,7 +1476,9 @@
 
 .programs-section {
   padding: 120px 7%;
-  background: #0d0d0d;
+  background:
+    radial-gradient(ellipse at 15% 50%, rgba(214,166,79,0.055), transparent 42%),
+    #17140f;
   position: relative;
   overflow: hidden;
 }
@@ -1785,7 +1792,9 @@
 ================================= */
 
 .trainers-section {
-  background: #080808;
+  background:
+    radial-gradient(ellipse at 88% 30%, rgba(214,166,79,0.07), transparent 46%),
+    #15120d;
   padding: 120px 7%;
   position: relative;
   overflow: hidden;
@@ -2088,7 +2097,9 @@
 ================================= */
 
 .membership-section {
-  background: #0d0d0d;
+  background:
+    radial-gradient(ellipse at 50% 20%, rgba(214,166,79,0.06), transparent 45%),
+    #17140f;
   padding: 120px 7%;
   position: relative;
   overflow: hidden;
@@ -2393,7 +2404,9 @@
 .footer-section {
   position: relative;
   padding: 85px 7% 25px;
-  background: #050505;
+  background:
+    radial-gradient(ellipse at 85% 25%, rgba(214,166,79,0.07), transparent 46%),
+    #15120d;
   border-top: 1px solid #252525;
 }
 
@@ -2621,7 +2634,7 @@
       rgba(214,166,79,0.1),
       transparent 31%
     ),
-    #080808;
+    #13110d;
 }
 
 .contact-page-container {
@@ -2723,7 +2736,9 @@
   display: grid;
   place-items: center;
   text-align: center;
-  background: #080808;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(214,166,79,0.09), transparent 50%),
+    #13110d;
 }
 
 .not-found h1 {
